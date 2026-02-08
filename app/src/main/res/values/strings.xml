@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Certificate App</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="student_dashboard_title">User Dashboard</string>
+    <string name="admin_dashboard_title">Admin Dashboard</string>
+    <string name="status_pending">Pending</string>
+    <string name="status_verified">Verified</string>
+    <string name="status_rejected">Rejected</string>
+    <string name="certificate_preview">Certificate preview</string>
+    <string name="no_file_selected">No file selected</string>
+    <string name="document_preview">Document preview</string>
+    <string name="selected_file_fallback">Selected file</string>
+    <string name="attachment_info_unknown">Unknown file</string>
+    <string name="open_attachment">Open attachment</string>
+    <string name="message_attachment_not_available">Attachment not available</string>
+    <string name="error_no_app_to_open">No application found to open this file type</string>
+    <string name="error_unable_to_open_attachment">Unable to open attachment</string>
+</resources>

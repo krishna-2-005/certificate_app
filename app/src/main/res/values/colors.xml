@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="primaryBlue">#2D63F1</color>
+    <color name="primaryBlueDark">#1F4AD3</color>
+    <color name="accentPurple">#6C63FF</color>
+    <color name="accentIndigo">#4F46E5</color>
+    <color name="backgroundLight">#F4F7FC</color>
+    <color name="surfaceCard">#FFFFFFFF</color>
+    <color name="textPrimary">#1F2933</color>
+    <color name="textSecondary">#6B7280</color>
+    <color name="dividerSoft">#E5E7EB</color>
+    <color name="statusPendingBg">#FFF7E6</color>
+    <color name="statusPendingText">#C27803</color>
+    <color name="statusVerifiedBg">#E8F5E9</color>
+    <color name="statusVerifiedText">#2E7D32</color>
+    <color name="statusRejectedBg">#FDECEA</color>
+    <color name="statusRejectedText">#C62828</color>
+    <color name="chipBackground">#EEF2FF</color>
+</resources>

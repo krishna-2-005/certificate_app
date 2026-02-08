@@ -1,0 +1,21 @@
+<resources>
+    <string-array name="gender_array">
+        <item>Male</item>
+        <item>Female</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="certificate_categories">
+        <item>Academic</item>
+        <item>Professional</item>
+        <item>Technical Skills</item>
+        <item>Soft Skills</item>
+        <item>Language</item>
+        <item>Workshop</item>
+        <item>Conference</item>
+        <item>Competition</item>
+        <item>Internship</item>
+        <item>Online Course</item>
+        <item>Other</item>
+    </string-array>
+</resources>

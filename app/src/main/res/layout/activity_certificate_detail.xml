@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F7FC">
+
+    <com.google.android.material.appbar.AppBarLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            app:navigationIcon="@drawable/ic_close"
+            app:title="Certificate Details" />
+
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <com.google.android.material.card.MaterialCardView
+                style="@style/ProfileCardView">
+
+                <LinearLayout
+                    style="@style/ProfileLinearLayout">
+
+                    <TextView
+                        android:id="@+id/tvDetailTitle"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Certificate Title"
+                        android:textSize="24sp"
+                        android:textStyle="bold"
+                        android:textColor="?attr/colorPrimary" />
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/tvDetailCategory"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:text="Category"
+                        style="@style/Widget.Material3.Chip.Assist" />
+
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                style="@style/ProfileCardView">
+
+                <LinearLayout
+                    style="@style/ProfileLinearLayout">
+
+                    <TextView
+                        style="@style/ProfileLabel"
+                        android:text="Issued By" />
+
+                    <TextView
+                        android:id="@+id/tvDetailIssuedBy"
+                        style="@style/ProfileValue"
+                        android:text="Organization Name" />
+
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                style="@style/ProfileCardView">
+
+                <LinearLayout
+                    style="@style/ProfileLinearLayout">
+
+                    <TextView
+                        style="@style/ProfileLabel"
+                        android:text="Issue Date" />
+
+                    <TextView
+                        android:id="@+id/tvDetailIssueDate"
+                        style="@style/ProfileValue"
+                        android:text="01/01/2024" />
+
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                style="@style/ProfileCardView">
+
+                <LinearLayout
+                    style="@style/ProfileLinearLayout">
+
+                    <TextView
+                        style="@style/ProfileLabel"
+                        android:text="Certificate Number" />
+
+                    <TextView
+                        android:id="@+id/tvDetailCertNumber"
+                        style="@style/ProfileValue"
+                        android:text="CERT-12345" />
+
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                style="@style/ProfileCardView">
+
+                <LinearLayout
+                    style="@style/ProfileLinearLayout">
+
+                    <TextView
+                        style="@style/ProfileLabel"
+                        android:text="Description" />
+
+                    <TextView
+                        android:id="@+id/tvDetailDescription"
+                        style="@style/ProfileValue"
+                        android:layout_marginTop="8dp"
+                        android:text="Certificate description goes here..." />
+
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                style="@style/ProfileCardView">
+
+                <LinearLayout
+                    style="@style/ProfileLinearLayout">
+
+                    <TextView
+                        style="@style/ProfileLabel"
+                        android:text="Status" />
+
+                    <TextView
+                        android:id="@+id/tvDetailStatus"
+                        style="@style/ProfileValue"
+                        android:text="Pending" />
+
+                    <TextView
+                        style="@style/ProfileLabel"
+                        android:layout_marginTop="12dp"
+                        android:text="Submitted On" />
+
+                    <TextView
+                        android:id="@+id/tvDetailCreatedAt"
+                        style="@style/ProfileValue"
+                        android:text="27 Oct 2025" />
+
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardAttachment"
+                style="@style/ProfileCardView"
+                android:visibility="gone">
+
+                <LinearLayout
+                    style="@style/ProfileLinearLayout">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <ImageView
+                            android:id="@+id/imgAttachmentIcon"
+                            android:layout_width="40dp"
+                            android:layout_height="40dp"
+                            android:contentDescription="@string/document_preview"
+                            android:src="@drawable/ic_document" />
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="12dp"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/tvAttachmentName"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:textColor="?attr/colorOnSurface"
+                                android:textSize="16sp"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:id="@+id/tvAttachmentInfo"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="4dp"
+                                android:textColor="@color/textSecondary"
+                                android:textSize="14sp" />
+                        </LinearLayout>
+
+                    </LinearLayout>
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnOpenAttachment"
+                        style="@style/Widget.Material3.Button.OutlinedButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="16dp"
+                        android:text="@string/open_attachment"
+                        android:textAllCaps="false"
+                        app:icon="@drawable/ic_document"
+                        app:iconGravity="textStart"
+                        app:iconPadding="12dp" />
+
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnDeleteCertificate"
+                style="@style/Widget.Material3.Button.TonalButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="Delete Certificate"
+                android:textColor="@android:color/holo_red_dark"
+                app:icon="@drawable/ic_delete"
+                app:iconTint="@android:color/holo_red_dark" />
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

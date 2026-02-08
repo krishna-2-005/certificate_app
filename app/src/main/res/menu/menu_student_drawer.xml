@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:id="@+id/groupMain">
+        <item
+            android:id="@+id/nav_dashboard"
+            android:icon="@drawable/ic_menu_dashboard"
+            android:title="Dashboard" />
+        <item
+            android:id="@+id/nav_profile"
+            android:icon="@drawable/ic_menu_profile"
+            android:title="Profile" />
+    </group>
+
+    <group android:id="@+id/groupCertificates" android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_add_certificate"
+            android:icon="@drawable/ic_menu_add"
+            android:title="Add Certification" />
+        <item
+            android:id="@+id/nav_view_certificates"
+            android:icon="@drawable/ic_menu_certificates"
+            android:title="View Certifications" />
+        <item
+            android:id="@+id/nav_internships"
+            android:icon="@drawable/ic_menu_internships"
+            android:title="Available Internships" />
+    </group>
+
+    <group android:id="@+id/groupSettings" android:checkableBehavior="none">
+        <item
+            android:id="@+id/nav_logout"
+            android:icon="@drawable/ic_logout"
+            android:title="Logout" />
+    </group>
+</menu>

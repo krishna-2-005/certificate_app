@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F7FC"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".MainActivity">
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="?attr/colorPrimary"
+        android:theme="@style/ThemeOverlay.Material3.ActionBar"
+        app:title="Certificate App" />
+
+
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="2dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="User Information"
+                android:textAppearance="?attr/textAppearanceHeadline6" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="View and manage your profile details"
+                android:textAppearance="?attr/textAppearanceBody2" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnEditProfile"
+                style="@style/Widget.Material3.Button.Icon"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="Edit Profile"
+                app:icon="@drawable/ic_edit" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnViewCertificates"
+                style="@style/Widget.Material3.Button.TonalButton.Icon"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="View Certificates"
+                app:icon="@drawable/ic_certificate" />
+
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="16dp">
+
+    <com.google.android.material.card.MaterialCardView style="@style/ProfileCardView">
+
+        <LinearLayout style="@style/ProfileLinearLayout">
+
+            <TextView
+                style="@style/ProfileLabel"
+                android:text="User ID" />
+
+            <TextView
+                android:id="@+id/tvUserId"
+                style="@style/ProfileValue"
+                tools:text="70572300034" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <com.google.android.material.card.MaterialCardView style="@style/ProfileCardView">
+
+        <LinearLayout style="@style/ProfileLinearLayout">
+
+            <TextView
+                style="@style/ProfileLabel"
+                android:text="Username" />
+
+            <TextView
+                android:id="@+id/tvUsername"
+                style="@style/ProfileValue"
+                tools:text="Kuchuru Sai Krishna Reddy" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <com.google.android.material.card.MaterialCardView style="@style/ProfileCardView">
+
+        <LinearLayout style="@style/ProfileLinearLayout">
+
+            <TextView
+                style="@style/ProfileLabel"
+                android:text="Email Address" />
+
+            <TextView
+                android:id="@+id/tvEmail"
+                style="@style/ProfileValue"
+                tools:text="kuchurusai.krishna34@nmims.in" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <com.google.android.material.card.MaterialCardView style="@style/ProfileCardView">
+
+        <LinearLayout style="@style/ProfileLinearLayout">
+
+            <TextView
+                style="@style/ProfileLabel"
+                android:text="Batch Year" />
+
+            <TextView
+                android:id="@+id/tvBatchYear"
+                style="@style/ProfileValue"
+                tools:text="2027" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <com.google.android.material.card.MaterialCardView style="@style/ProfileCardView">
+
+        <LinearLayout style="@style/ProfileLinearLayout">
+
+            <TextView
+                style="@style/ProfileLabel"
+                android:text="Branch" />
+
+            <TextView
+                android:id="@+id/tvBranch"
+                style="@style/ProfileValue"
+                tools:text="Computer Science" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>
+
